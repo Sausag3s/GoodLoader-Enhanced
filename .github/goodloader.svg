@@ -6,14 +6,9 @@
       <stop offset=".58" stop-color="#0b234c"/>
       <stop offset="1" stop-color="#12499e"/>
     </linearGradient>
-    <linearGradient id="ice" x1="0" x2=".8" y2="1">
-      <stop stop-color="#99f4ff"/>
-      <stop offset="1" stop-color="#40acff"/>
-    </linearGradient>
     <linearGradient id="line">
       <stop stop-color="#489aff" stop-opacity="0"/>
-      <stop offset=".38" stop-color="#68ceff" stop-opacity=".52"/>
-      <stop offset=".65" stop-color="#68ceff" stop-opacity=".16"/>
+      <stop offset=".5" stop-color="#68ceff" stop-opacity=".55"/>
       <stop offset="1" stop-color="#68ceff" stop-opacity=".08"/>
     </linearGradient>
     <clipPath id="frame"><rect width="960" height="152" rx="18"/></clipPath>
@@ -45,18 +40,7 @@
     </g>
   </g>
 
-  <g transform="translate(46 35)" stroke-linejoin="round">
-    <path d="M0 56 39 76 78 56" stroke="#3474ff" stroke-width="10" fill="none"/>
-    <path d="M0 39 39 59 78 39" stroke="#39b4ff" stroke-width="10" fill="none"/>
-    <path d="m0 22 39-20 39 20-39 20Z" fill="url(#ice)" stroke="#77ddff" stroke-width="3"/>
-    <path d="M33 16 22 22 33 28M45 16 56 22 45 28" stroke="#0a214b" stroke-width="4" fill="none"/>
-  </g>
-  <text x="153" y="97" fill="#fafcff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="62" letter-spacing="-2.5">Good<tspan fill="#7ad7ff">Loader</tspan></text>
-  <g transform="translate(545 56)">
-    <rect width="169" height="40" rx="20" stroke="#73c9ff" stroke-opacity=".85" fill="#081e44"/>
-    <text x="85" y="26" text-anchor="middle" fill="#c3ebff" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="bold" letter-spacing="2">SOURCE ONLY</text>
-  </g>
-  <svg x="794" y="23" width="92" height="68.67" viewBox="232 307 560 418" fill="white" fill-rule="evenodd">
+  <svg x="37" y="32" width="118" height="88.08" viewBox="232 307 560 418" fill="white" fill-rule="evenodd">
     <title>GoodFeelings</title>
     <path d="M686 316H446Q410 316 386 349L239 542L270 587Q281 605 305 605H377L345 648L384 706L596 427H467Q452 427 443 439L403 492H466L436 531Q430 539 418 539H346Q330 539 341 523L437 395Q446 382 461 382H637Z
       M551 324H446Q413 324 392 353L250 542L277 583Q286 597 303 597H380Q396 597 385 610L355 648L386 696L389 691L361 648L391 609Q402 592 383 592H303Q289 592 281 580L256 542L396 356Q414 329 446 329H548Z
@@ -67,5 +51,10 @@
     <path d="M701 538H555Q524 538 505 565L392 715H475L551 615Q559 605 570 605H651Z
       M532 553Q521 557 512 568L407 708H413Z"/>
   </svg>
-  <text x="840" y="122" fill="#f3faff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" letter-spacing="-.35" text-anchor="middle">goodfeelings.cc</text>
+  <text x="179" y="85" fill="#fafcff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="62" letter-spacing="-2.5">Good<tspan fill="#7ad7ff">Loader</tspan></text>
+  <text x="182" y="117" fill="#b0d7fa" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" letter-spacing=".4">goodfeelings.cc</text>
+  <g transform="translate(727 53)">
+    <rect width="187" height="46" rx="23" stroke="#73c9ff" stroke-opacity=".85" fill="#081e44"/>
+    <text x="94" y="29" text-anchor="middle" fill="#c3ebff" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="bold" letter-spacing="2">SOURCE ONLY</text>
+  </g>
 </svg>
