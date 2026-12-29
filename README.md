@@ -1,9 +1,13 @@
-![GoodLoader · Source only](.github/goodloader.svg)
+[![GoodLoader · Source only · GoodFeelings](.github/goodloader.svg)](https://goodfeelings.cc/)
 
 **GoodLoader** is the part of **Leonida Menu v0.8** that lets compatible PC mods for GTA VI run on PS5 using their original `.asi` and `.dll` files.
 
 > [!IMPORTANT]
 > **Source code only.** There is no ready-to-run PS5 payload (`.elf`) in this repository. No game files or playable mods are included.
+
+## Xbox → PS5 address mapping
+
+GoodLoader maps Xbox function offsets used by PC mods to the corresponding PS5 addresses. Each table covers **134,094** offsets, with **61,987** mappings enabled for [01.002.001](game/01.002.001/pc_rows.tsv) and **47,582** for [01.003.001](game/01.003.001/pc_rows.tsv).
 
 ## Thank you, flashierpeak 💙
 
